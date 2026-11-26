@@ -1,0 +1,16 @@
+{
+  "name": "gerenciador-tarefas",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de tarefas em Node.js + Express (projeto de Desenvolvimento de Software em Nuvem)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "ISC"
+}

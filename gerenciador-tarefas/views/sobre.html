@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre | TaskFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Task<span>Flow</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav" id="nav">
+        <a href="/">Início</a>
+        <a href="/tarefas">Tarefas</a>
+        <a href="/sobre" class="ativo">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="page-title">Sobre o sistema</h1>
+      <p class="page-sub">Conheça o TaskFlow e as tecnologias usadas no projeto.</p>
+
+      <section class="card">
+        <h3>O que é o TaskFlow?</h3>
+        <p>O TaskFlow é uma aplicação web de gerenciamento de tarefas desenvolvida como projeto da disciplina de
+        <strong>Desenvolvimento de Software em Nuvem</strong>. Ela segue o modelo <em>request-response</em>:
+        o navegador envia uma requisição a uma rota e o servidor Node.js responde com uma página HTML.</p>
+      </section>
+
+      <h2 class="titulo">Tecnologias utilizadas</h2>
+      <ul class="tech-list">
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git &amp; GitHub</li>
+        <li>Amazon AWS (EC2)</li>
+        <li>Railway</li>
+      </ul>
+
+      <h2 class="titulo">Rotas da aplicação</h2>
+      <section class="grid">
+        <article class="card"><h3>/</h3><p>Página inicial com a apresentação do sistema.</p></article>
+        <article class="card"><h3>/tarefas</h3><p>Página de gerenciamento: criar, concluir, filtrar e excluir tarefas.</p></article>
+        <article class="card"><h3>/sobre</h3><p>Esta página, com informações sobre o projeto e as tecnologias.</p></article>
+      </section>
+
+      <h2 class="titulo">Publicação na nuvem</h2>
+      <section class="card">
+        <ol class="passos">
+          <li>O código é versionado com Git e armazenado no GitHub.</li>
+          <li>Na AWS, o código é clonado em uma instância EC2 e executado com Node.js.</li>
+          <li>No Railway, o mesmo repositório é conectado e o deploy é feito automaticamente.</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    TaskFlow &copy; 2026 &mdash; Projeto de Desenvolvimento de Software em Nuvem &middot; Node.js + Express
+  </footer>
+
+  <script src="/js/menu.js"></script>
+</body>
+</html>

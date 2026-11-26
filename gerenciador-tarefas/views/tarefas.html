@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarefas | TaskFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Task<span>Flow</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav" id="nav">
+        <a href="/">Início</a>
+        <a href="/tarefas" class="ativo">Tarefas</a>
+        <a href="/sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="page-title">Minhas tarefas</h1>
+      <p class="page-sub">Adicione, conclua e remova tarefas. Os dados ficam salvos no seu navegador.</p>
+
+      <section class="stats">
+        <div class="stat"><strong id="stat-total">0</strong><span>Total</span></div>
+        <div class="stat"><strong id="stat-pendentes">0</strong><span>Pendentes</span></div>
+        <div class="stat"><strong id="stat-concluidas">0</strong><span>Concluídas</span></div>
+      </section>
+
+      <section class="card">
+        <form id="form-tarefa" class="form-tarefa" autocomplete="off">
+          <input type="text" id="titulo" placeholder="Digite uma nova tarefa..." maxlength="120" aria-label="Título da tarefa">
+          <select id="prioridade" aria-label="Prioridade">
+            <option value="alta">Prioridade alta</option>
+            <option value="media" selected>Prioridade média</option>
+            <option value="baixa">Prioridade baixa</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Adicionar</button>
+        </form>
+      </section>
+
+      <div class="filtros">
+        <button type="button" class="filtro ativo" data-filtro="todas">Todas</button>
+        <button type="button" class="filtro" data-filtro="pendentes">Pendentes</button>
+        <button type="button" class="filtro" data-filtro="concluidas">Concluídas</button>
+        <button type="button" class="limpar" id="limpar">Limpar concluídas</button>
+      </div>
+
+      <ul class="lista" id="lista"></ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    TaskFlow &copy; 2026 &mdash; Projeto de Desenvolvimento de Software em Nuvem &middot; Node.js + Express
+  </footer>
+
+  <script src="/js/menu.js"></script>
+  <script src="/js/tarefas.js"></script>
+</body>
+</html>
